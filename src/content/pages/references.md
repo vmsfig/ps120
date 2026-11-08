@@ -11,6 +11,8 @@ description: Sources used on this website, in APA style.
 
 - Albuquerque, G. (2023). *<span lang="pt-BR">TBT: Do alto da Torre de TV, uma Brasília monumental</span>* [Photograph]. Agência Brasília; Wikimedia Commons. https://commons.wikimedia.org/wiki/File:15_11_2023_-_-TBT_Do_alto_da_Torre_de_TV,_uma_Bras%C3%ADlia_monumental_(53333962689).jpg
 
+- Anthropic. (2026). *Claude* (Opus 5.5) [Large language model]. https://claude.ai
+
 - Ball, M., Burns, E. B., James, P. E., Martins, L., Schneider, R. M., Westphalen, E. M., Momsen, R. P., & The Editors of Encyclopaedia Britannica. (n.d.). *Brazil*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Brazil
 
 - *The Book of Mormon: Another Testament of Jesus Christ*. (2013). The Church of Jesus Christ of Latter-day Saints. https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/30?lang=eng
@@ -86,3 +88,5 @@ description: Sources used on this website, in APA style.
 - TUBS. (2013). *Brazil, administrative divisions (states) - en - colored* [Map]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Brazil,_administrative_divisions_(states)_-_en_-_colored.svg
 
 - Vasconcelos, J. P. de. (2015). *Itaimbezinho Canyon - Brasil* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Itaimbezinho_Canyon_-_Brasil_(19704641331).jpg
+
+**Note on AI use:** AI (Claude, by Anthropic) was used to review the English and to help write the page's code.
