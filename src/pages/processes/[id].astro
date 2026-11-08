@@ -70,3 +70,89 @@ const questions = entry.data.questions ?? [];
     <a class="process-nav-all" href={`${base}#processes-heading`}>All Earth Processes</a>
   </nav>
 </Base>
+
+<script>
+  // Map timelines: a list of dated maps (<figure class="map-timeline"><ol><li data-year>…) becomes one map
+  // that fades from year to year, with play/pause, a slider, and year buttons. Without JavaScript the
+  // list stays a grid of maps with their notes, so nothing is lost.
+  const STEP_MS = 1500;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  document.querySelectorAll<HTMLElement>('.map-timeline').forEach((figure, n) => {
+    const list = figure.querySelector('ol');
+    const frames = [...figure.querySelectorAll<HTMLLIElement>('li[data-year]')];
+    if (!list || frames.length < 2) return;
+    const years = frames.map((f) => f.dataset.year ?? '');
+    const id = `map-timeline-${n}`;
+
+    const stamp = document.createElement('span');
+    stamp.className = 'map-timeline-stamp';
+    stamp.setAttribute('aria-hidden', 'true');
+    list.append(stamp);
+
+    const controls = document.createElement('div');
+    controls.className = 'map-timeline-controls';
+    controls.innerHTML = `
+      <button type="button" class="map-timeline-play" aria-controls="${id}-note">
+        <span class="map-timeline-icon" aria-hidden="true"></span><span class="map-timeline-play-label">Play</span>
+      </button>
+      <input type="range" class="map-timeline-range" min="0" max="${frames.length - 1}" step="1" value="0"
+        aria-label="Year" aria-controls="${id}-note">
+      <div class="map-timeline-ticks" role="group" aria-label="Jump to a year"
+        style="--count: ${frames.length}">
+        ${years.map((y, i) => `<button type="button" data-i="${i}">${y}</button>`).join('')}
+      </div>`;
+    const note = document.createElement('p');
+    note.className = 'map-timeline-live';
+    note.id = `${id}-note`;
+    note.setAttribute('aria-live', 'polite');
+    list.after(controls, note);
+
+    const play = controls.querySelector<HTMLButtonElement>('.map-timeline-play')!;
+    const playLabel = controls.querySelector<HTMLElement>('.map-timeline-play-label')!;
+    const range = controls.querySelector<HTMLInputElement>('.map-timeline-range')!;
+    const ticks = [...controls.querySelectorAll<HTMLButtonElement>('.map-timeline-ticks button')];
+
+    let current = -1;
+    let timer: number | undefined;
+
+    const show = (i: number) => {
+      if (i === current) return;
+      current = i;
+      frames.forEach((f, j) => f.classList.toggle('is-active', j === i));
+      ticks.forEach((t, j) => (j === i ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current')));
+      range.value = String(i);
+      range.setAttribute('aria-valuetext', years[i]);
+      stamp.textContent = years[i];
+      note.innerHTML = frames[i].querySelector('.map-timeline-note')?.innerHTML ?? '';
+    };
+
+    const stop = () => {
+      window.clearInterval(timer);
+      timer = undefined;
+      figure.classList.remove('is-playing');
+      playLabel.textContent = current === frames.length - 1 ? 'Replay' : 'Play';
+    };
+    const start = () => {
+      if (current === frames.length - 1) show(0);
+      figure.classList.add('is-playing');
+      playLabel.textContent = 'Pause';
+      timer = window.setInterval(() => {
+        if (current >= frames.length - 1) return stop();
+        show(current + 1);
+        if (current === frames.length - 1) stop();
+      }, STEP_MS);
+    };
+
+    play.addEventListener('click', () => (timer === undefined ? start() : stop()));
+    range.addEventListener('input', () => { show(Number(range.value)); stop(); });
+    ticks.forEach((t) => t.addEventListener('click', () => { show(Number(t.dataset.i)); stop(); }));
+
+    // every frame is needed for the fade, so load them all once the timeline is enhanced
+    frames.forEach((f) => f.querySelector('img')?.setAttribute('loading', 'eager'));
+    figure.classList.add('is-enhanced');
+    figure.classList.toggle('no-fade', reduceMotion.matches);
+    reduceMotion.addEventListener('change', (e) => figure.classList.toggle('no-fade', e.matches));
+    show(0);
+  });
+</script>

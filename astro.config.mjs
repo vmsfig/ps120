@@ -50,15 +50,25 @@ function rehypeSections() {
 function rehypeReferenceIds() {
   // visible text only: raw HTML such as <span lang="pt-BR"> is skipped
   const text = (node) => (node.type === 'text' ? node.value : '') + (node.children ?? []).map(text).join('');
+  // the same author can appear more than once: the 2nd entry gets "-2", the 3rd "-3"... (in list order)
+  let seen;
   const visit = (node) => {
     if (node.type === 'element' && node.tagName === 'li') {
       const first = text(node).trim().replace(/^the\s+/i, '').match(/[\p{L}\d]+/u)?.[0];
-      if (first) node.properties = { ...node.properties, id: `ref-${first.toLowerCase()}` };
+      if (first) {
+        const id = `ref-${first.toLowerCase()}`;
+        const n = (seen.get(id) ?? 0) + 1;
+        seen.set(id, n);
+        node.properties = { ...node.properties, id: n === 1 ? id : `${id}-${n}` };
+      }
     }
     (node.children ?? []).forEach(visit);
   };
   return (tree, file) => {
-    if (file.path?.endsWith('references.md')) visit(tree);
+    if (file.path?.endsWith('references.md')) {
+      seen = new Map();
+      visit(tree);
+    }
   };
 }
 

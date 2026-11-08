@@ -589,6 +589,134 @@ main figure:not(.place-card) > figcaption::before {
 @media (min-width: 38em) {
   .place-card { grid-template-columns: 8rem 1fr; }
 }
+/* Maps inside an article: full reading width, a hairline frame, the caption carries the source */
+.map-figure { margin: var(--space-6) 0 var(--space-8); }
+.map-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.map-figure--narrow img { max-width: 22rem; }
+/* Map timeline: dated maps in the same frame. Without JS they sit in a grid with their notes;
+   with JS (.is-enhanced) they stack and fade from year to year, driven by play, a slider, and year buttons */
+.map-timeline-frames {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.map-timeline-note { margin: var(--space-2) 0 0; font-size: var(--text-meta); line-height: 1.45; }
+.map-timeline.is-enhanced .map-timeline-frames {
+  display: block;
+  position: relative;
+  aspect-ratio: 900 / 891;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.map-timeline.is-enhanced li {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 450ms ease-in-out;
+}
+.map-timeline.is-enhanced li.is-active { opacity: 1; }
+.map-timeline.no-fade li { transition: none; }
+.map-timeline.is-enhanced li img { border: 0; }
+.map-timeline.is-enhanced .map-timeline-note { display: none; }
+.map-timeline-stamp {
+  position: absolute;
+  left: var(--space-3);
+  bottom: var(--space-2);
+  font-family: var(--font-ui);
+  font-size: clamp(2rem, 9cqi, 3.5rem);
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  color: var(--green-dark);
+  text-shadow: 0 0 6px var(--paper), 0 0 2px var(--paper);
+  pointer-events: none;
+}
+.map-timeline.is-enhanced .map-timeline-frames { container-type: inline-size; }
+.map-timeline-controls {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas: "play range" "ticks ticks";
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-top: var(--space-3);
+  font-family: var(--font-ui);
+}
+.map-timeline-play {
+  grid-area: play;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;
+  padding: 0 var(--space-4);
+  font: inherit;
+  font-weight: 650;
+  color: var(--paper);
+  background: var(--green-dark);
+  border: 0;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.map-timeline-play:hover { background: var(--green); }
+.map-timeline-play:focus-visible, .map-timeline-ticks button:focus-visible, .map-timeline-range:focus-visible {
+  outline: 2px solid var(--blue, #1d3f8f);
+  outline-offset: 2px;
+}
+/* play triangle; two bars while playing */
+.map-timeline-icon {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0.4rem 0 0.4rem 0.65rem;
+  border-color: transparent transparent transparent currentColor;
+}
+.map-timeline.is-playing .map-timeline-icon {
+  width: 0.65rem;
+  height: 0.8rem;
+  border: 0;
+  border-left: 0.22rem solid currentColor;
+  border-right: 0.22rem solid currentColor;
+}
+.map-timeline-range { grid-area: range; width: 100%; min-height: 2.75rem; margin: 0; accent-color: var(--green-dark); }
+.map-timeline-ticks {
+  grid-area: ticks;
+  display: grid;
+  grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+}
+.map-timeline-ticks button {
+  min-height: 2.75rem;
+  padding: 0;
+  font: inherit;
+  font-size: var(--text-meta);
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  border-top: 2px solid var(--line);
+  cursor: pointer;
+}
+.map-timeline-ticks button:hover { color: var(--ink); }
+.map-timeline-ticks button[aria-current] { color: var(--green-dark); font-weight: 700; border-top-color: var(--green-dark); }
+.map-timeline-live {
+  min-height: 4.5em;
+  margin: var(--space-3) 0 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-meta);
+  line-height: 1.45;
+  color: var(--ink);
+}
+@media (max-width: 30em) {
+  .map-timeline-ticks button { font-size: 0.7rem; }
+}
 .questions {
   max-width: var(--measure);
   margin-top: var(--space-8);
