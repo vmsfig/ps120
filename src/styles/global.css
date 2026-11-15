@@ -599,6 +599,26 @@ main figure:not(.place-card) > figcaption::before {
   border: 1px solid var(--line);
 }
 .map-figure--narrow img { max-width: 22rem; }
+/* Bar chart inside a figure: one row per item, label / bar / value; the bar length comes from --w set in the Markdown */
+.bar-chart {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: var(--space-4);
+  list-style: none;
+  font-family: var(--font-ui);
+  font-size: var(--text-meta);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.bar-chart li {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr) 4.5rem;
+  align-items: center;
+  gap: var(--space-3);
+}
+.bar-chart-bar { display: block; width: var(--w); min-width: 2px; height: 0.9rem; background: var(--green); }
+.bar-chart-value { text-align: right; font-variant-numeric: tabular-nums; }
 /* Map timeline: dated maps in the same frame. Without JS they sit in a grid with their notes;
    with JS (.is-enhanced) they stack and fade from year to year, driven by play, a slider, and year buttons */
 .map-timeline-frames {
