@@ -14,8 +14,6 @@ place:                    # pin on the Home atlas
     credit: "The Eixo Monumental seen from the TV Tower, Brasília. Photo: Geovana Albuquerque, Agência Brasília (2023), Wikimedia Commons, CC BY 2.0."
 ---
 
-<!-- DRAFT (Week 2): written with AI help from verified sources. Before you push: rewrite every paragraph in your own voice, fill in the [PENDENTE] notes, and check each fact against the References page. Images are in public/images/maps/. -->
-
 ## Brazil on the globe
 
 <figure class="map-figure map-figure--narrow">
