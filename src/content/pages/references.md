@@ -174,4 +174,4 @@ description: Sources used on this website, in APA style.
 
 - Veloso, V. Q., Reis, F. A. V. G., Cabral, V. C., de Castro Ribeiro, T., Corrêa, C. V. dos S., Giordano, L. do C., & Sá, A. A. (2026). Integrated debris flow hazard assessment in critical infrastructure zones: A case study of the 2022 Cubatão event, Serra do Mar, Brazil. *Natural Hazards*, *122*(7), Article 315. https://doi.org/10.1007/s11069-026-07969-2
 
-**Note on AI use:** AI (Claude, by Anthropic) was used to review the English and to help write the page's code.
+**Note on AI use:** AI (Claude, by Anthropic) was used to review the English, to help write the site's code, and, on the Week 3 page, to help find sources and draft the text. Every source listed here was opened and checked against the facts it supports.

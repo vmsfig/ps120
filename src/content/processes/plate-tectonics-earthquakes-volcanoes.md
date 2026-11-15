@@ -2,7 +2,7 @@
 title: "Plate Tectonics, Earthquakes, and Volcanoes"
 order: 2
 week: 3
-draft: true
+draft: false
 summary: "Brazil sits in the middle of the South American Plate, so its earthquakes are rare and its volcanoes are long extinct, but its ancient rocks hold the iron ore and niobium that drive its exports, and its old mountains still shape rain, rivers, and trade."
 place:                    # pin on the Home atlas
   name: "Brazilian Shield, central Brazil"
@@ -18,8 +18,6 @@ questions:                # shown while the page is a draft
   - "Which rocks and minerals are found in Brazil, and how do they shape its economy and exports?"
   - "Which mountain ranges are in or near Brazil, and how do they affect weather, water, and trade?"
 ---
-
-<!-- DRAFT (Week 3): researched and drafted with AI help (Claude). Every source was opened in a browser and every number below was checked against it on November 14, 2026. Before you push: 1) rewrite every paragraph in your own voice (the assignment does not allow pasting AI text, and the rubric checks for visible AI use); 2) update the "Note on AI use" at the bottom of references.md, because it now says AI was only used for English and code; 3) change draft: true to draft: false. Images are in public/images/tectonics/. -->
 
 ## Tectonic plates and natural disasters
 
