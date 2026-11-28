@@ -11,6 +11,8 @@ description: Sources used on this website, in APA style.
 
 - Agence France-Presse. (2022, April 11). Illegal mining, abuses surge on Indigenous land in Brazil: Report. *Al Jazeera*. https://www.aljazeera.com/news/2022/4/11/illegal-mining-abuses-surge-on-indigenous-land-in-brazil-report
 
+- Agência Brasil. (2024, August 1). Amazon: Madeira River drops 35 cm to reach record low. *Agência Brasil*. https://agenciabrasil.ebc.com.br/en/geral/noticia/2024-08/amazon-madeira-river-drops-35-cm-reach-record-low
+
 - Agência Gov. (2025, July 30). *<span lang="pt-BR">Rede Sismográfica Brasileira registra terremoto de magnitude 8,8 Mw na Rússia</span>* [Brazilian Seismographic Network records a magnitude 8.8 Mw earthquake in Russia]. EBC. https://agenciagov.ebc.com.br/noticias/202507/megaterremoto-de-magnitude-8-8-mw-na-russia-e-registrado-pela-rede-sismografica-brasileira
 
 - Agência Nacional de Águas e Saneamento Básico. (2026, March 24). *<span lang="pt-BR">Programa Produtor de Água alcança quase 1,3 mil produtores rurais e investe R$ 144,4 milhões em ações de conservação de água e solo pelo Brasil</span>* [Water Producer Program reaches almost 1,300 farmers and invests R$144.4 million in water and soil conservation across Brazil]. https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/programa-produtor-de-agua-alcanca-quase-1-3-mil-produtores-rurais-e-investe-r-144-4-milhoes-em-acoes-de-conservacao-de-agua-e-solo-pelo-brasil
@@ -20,6 +22,12 @@ description: Sources used on this website, in APA style.
 - Albernaz, J. T. (1640). *<span lang="pt-BR">Bahia de Todos os Santos</span>* [Map]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Atlas_de_Jo%C3%A3o_Teixeira_Albernaz,_1640_-_Bahia_de_Todos_os_Santos.jpg
 
 - Albuquerque, G. (2023). *<span lang="pt-BR">TBT: Do alto da Torre de TV, uma Brasília monumental</span>* [Photograph]. Agência Brasília; Wikimedia Commons. https://commons.wikimedia.org/wiki/File:15_11_2023_-_-TBT_Do_alto_da_Torre_de_TV,_uma_Bras%C3%ADlia_monumental_(53333962689).jpg
+
+- Almeida, D. (2023, September 6). Cyclone leaves 22 dead and triggers flooding in Southern Brazil. *Agência Brasil*. https://agenciabrasil.ebc.com.br/en/geral/noticia/2023-09/cyclone-leaves-22-dead-and-triggers-flooding-southern-brazil
+
+- Almeida, M. (2012). *<span lang="pt-BR">Falésias de Pipa - Rio Grande do Norte - Brasil</span>* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Fal%C3%A9sias_de_Pipa_-_Rio_Grande_do_Norte_-_Brasil_(7558395018).jpg
+
+- Alves, R. P. (2010). *<span lang="pt-BR">Morro Dois Irmãos - Fernando de Noronha</span>* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Morro_Dois_Irm%C3%A3os_-_Fernando_de_Noronha.jpg
 
 - Andrello, G. (2004). *Taurepang*. <span lang="pt-BR">Povos Indígenas no Brasil</span>; Instituto Socioambiental. https://pib.socioambiental.org/en/Povo:Taurepang
 
@@ -49,28 +57,30 @@ description: Sources used on this website, in APA style.
 
 - Britannica Editors. (n.d.-e). *Mantiqueira Mountains*. Britannica. Retrieved November 14, 2026, from https://www.britannica.com/place/Mantiqueira-Mountains
 
-- Britannica Editors. (n.d.-f). *Maranhão*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Maranhao
+- Britannica Editors. (n.d.-f). *Marajó Island*. Britannica. Retrieved November 28, 2026, from https://www.britannica.com/place/Marajo-Island
 
-- Britannica Editors. (n.d.-g). *Mato Grosso do Sul*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Mato-Grosso-do-Sul
+- Britannica Editors. (n.d.-g). *Maranhão*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Maranhao
 
-- Britannica Editors. (n.d.-h). *Mount Roraima*. Britannica. Retrieved November 14, 2026, from https://www.britannica.com/place/Mount-Roraima
+- Britannica Editors. (n.d.-h). *Mato Grosso do Sul*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Mato-Grosso-do-Sul
 
-- Britannica Editors. (n.d.-i). *Paraná Plateau*. Britannica. Retrieved November 14, 2026, from https://www.britannica.com/place/Parana-Plateau
+- Britannica Editors. (n.d.-i). *Mount Roraima*. Britannica. Retrieved November 14, 2026, from https://www.britannica.com/place/Mount-Roraima
 
-- Britannica Editors. (n.d.-j). *Rondônia*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Rondonia
+- Britannica Editors. (n.d.-j). *Paraná Plateau*. Britannica. Retrieved November 14, 2026, from https://www.britannica.com/place/Parana-Plateau
 
-- Britannica Editors. (n.d.-k). *Roraima*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Roraima
+- Britannica Editors. (n.d.-k). *Rondônia*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Rondonia
 
-- Britannica Editors. (n.d.-l). *Santos*. Britannica. Retrieved November 14, 2026, from https://www.britannica.com/place/Santos
+- Britannica Editors. (n.d.-l). *Roraima*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Roraima
+
+- Britannica Editors. (n.d.-m). *Santos*. Britannica. Retrieved November 14, 2026, from https://www.britannica.com/place/Santos
 
 
-- Britannica Editors. (n.d.-m). *Serra do Mar*. Britannica. Retrieved November 14, 2026, from https://www.britannica.com/place/Serra-do-Mar
+- Britannica Editors. (n.d.-n). *Serra do Mar*. Britannica. Retrieved November 14, 2026, from https://www.britannica.com/place/Serra-do-Mar
 
-- Britannica Editors. (n.d.-n). *Tocantins*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Tocantins
+- Britannica Editors. (n.d.-o). *Tocantins*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/place/Tocantins
 
-- Britannica Editors. (n.d.-o). *Treaty of Tordesillas*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/event/Treaty-of-Tordesillas
+- Britannica Editors. (n.d.-p). *Treaty of Tordesillas*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/event/Treaty-of-Tordesillas
 
-- Britannica Editors. (n.d.-p). *War of the Emboabas*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/event/War-of-the-Emboabas
+- Britannica Editors. (n.d.-q). *War of the Emboabas*. Britannica. Retrieved November 7, 2026, from https://www.britannica.com/event/War-of-the-Emboabas
 
 - Camargo, M. (2016). *Chapada dos Veadeiros 18* [Photograph]. Agência Brasil; Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Chapada_dos_Veadeiros_18.jpg
 
@@ -96,6 +106,8 @@ description: Sources used on this website, in APA style.
 
 - Corrêa, D. (2024, October 21). *Vale proposes final deal in compensation for Mariana disaster*. Agência Brasil. https://agenciabrasil.ebc.com.br/en/geral/noticia/2024-10/vale-proposes-final-deal-compensation-mariana-disaster
 
+- Corrêa, G. (2025, January 3). <span lang="pt-BR">Fernando de Noronha: Taxa de visitação sobe para R$ 101 por dia</span> [Fernando de Noronha: Visitor fee rises to R$101 per day]. *Agência Brasil*. https://agenciabrasil.ebc.com.br/economia/noticia/2025-01/fernando-de-noronha-taxa-de-visitacao-sobe-para-r-101-por-dia
+
 - Crist, R. E., Parsons, J. J., Schultz, A. R., & The Editors of Encyclopaedia Britannica. (n.d.). *Amazon River*. Britannica. Retrieved October 28, 2026, from https://www.britannica.com/place/Amazon-River
 
 - Dadalti, J. (2018). *<span lang="pt-BR">Lençóis Maranhenses 2018 (cropped)</span>* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Len%C3%A7%C3%B3is_Maranhenses_2018_(cropped).jpg
@@ -110,7 +122,13 @@ description: Sources used on this website, in APA style.
 
 - Figueiredo, M. A., Varajão, A. F. D. C., Fabris, J. D., Loutfi, I. S., & Carvalho, A. P. (2004). <span lang="pt-BR">Alteração superficial e pedogeomorfologia no sul do Complexo Bação – Quadrilátero Ferrífero (MG)</span> [Surface alteration and pedogeomorphology in the south of the Bação Complex, Quadrilátero Ferrífero, Minas Gerais]. *<span lang="pt-BR">Revista Brasileira de Ciência do Solo</span>, 28*(4). https://doi.org/10.1590/S0100-06832004000400012
 
+- Figueiredo, P. (2018, August 22). <span lang="pt-BR">Brasil foi o local que mais recebeu escravos nas Américas</span> [Brazil was the place that received the most enslaved people in the Americas]. *<span lang="pt-BR">Agência Pública</span>*. https://apublica.org/checagem/2018/08/truco-brasil-foi-o-local-que-mais-recebeu-escravos-nas-americas/
+
 - Fioravanti, C. (2004, August). The heat that makes the ground tremble. *Pesquisa FAPESP*, (102). https://revistapesquisa.fapesp.br/en/the-heat-that-makes-the-ground-tremble/
+
+- Fioravanti, C. (2018, December). <span lang="pt-BR">A progressiva destruição das praias brasileiras</span> [The progressive destruction of Brazilian beaches]. *<span lang="pt-BR">Revista Pesquisa FAPESP</span>*, (274). https://revistapesquisa.fapesp.br/a-progressiva-destruicao-das-praias-brasileiras/
+
+- Fioravanti, C. (2021, February). <span lang="pt-BR">As serras do litoral se movem</span> [The coastal mountains are moving]. *<span lang="pt-BR">Revista Pesquisa FAPESP</span>*, (300). https://revistapesquisa.fapesp.br/as-serras-do-litoral-se-movem/
 
 - Fioravanti, C. (2023). The long history of the São Francisco River. *Pesquisa FAPESP*, (331). https://revistapesquisa.fapesp.br/wp-content/uploads/2024/06/040-043_sao-francisco_331-ING.pdf
 
@@ -122,6 +140,8 @@ description: Sources used on this website, in APA style.
 
 
 - Frank, H. T., Gomes, M. E. B., & Formoso, M. L. L. (2009). <span lang="pt-BR">Revisão da extensão areal e do volume da Formação Serra Geral, Bacia do Paraná, América do Sul</span> [Review of the areal extent and volume of the Serra Geral Formation, Paraná Basin, South America]. *<span lang="pt-BR">Pesquisas em Geociências</span>*, *36*(1), 49–57. https://seer.ufrgs.br/PesquisasemGeociencias/article/view/17874
+
+- Gandra, A. (2025, October 31). <span lang="pt-BR">Em 2024, alertas chegaram a toda a população em 42,9% do RS</span> [In 2024, alerts reached the whole population in 42.9% of Rio Grande do Sul]. *Agência Brasil*. https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-10/em-2024-alertas-chegaram-toda-populacao-em-429-do-rs
 
 - Global Volcanism Program. (2026). *Trindade (385051)* [Database entry]. In E. Venzke (Comp.), *Volcanoes of the world* (Version 5.4.0). Smithsonian Institution. https://volcano.si.edu/volcano.cfm?vn=385051
 
@@ -174,6 +194,10 @@ description: Sources used on this website, in APA style.
 
 - Machado, R., Jacques, P. D., & Nummer, A. R. (2022). Mesozoic/Cenozoic strike-slip tectonics in the Catarinense Shield and its correlation with structures associated with the continental rift in southeastern Brazil. *Anais da Academia Brasileira de Ciências*, *94*, Article e20211033. https://doi.org/10.1590/0001-3765202220211033
 
+- Marcelino, E. V., Rudorff, F. M., Marcelino, I. P. V. O., Goerl, R. F., & Kobiyama, M. (2005). <span lang="pt-BR">Impacto do furacão Catarina sobre a região sul catarinense: Monitoramento e avaliação pós-desastre</span> [Impact of Hurricane Catarina on southern Santa Catarina: Post-disaster monitoring and assessment]. *<span lang="pt-BR">Geografia</span>, 30*(3), 559–582. https://periodicos.rc.biblioteca.unesp.br/index.php/ageteo/article/download/651/548
+
+- Marengo, J. A., Dolif, G., Cuartas, A., Camarinha, P., Gonçalves, D., Luiz, R., Silva, L., Alvala, R. C. S., Seluchi, M. E., Moraes, O. L., Soares, W. R., & Nobre, C. A. (2024). <span lang="pt-BR">O maior desastre climático do Brasil: Chuvas e inundações no estado do Rio Grande do Sul em abril-maio 2024</span> [Brazil's largest climate disaster: Rain and floods in the state of Rio Grande do Sul in April–May 2024]. *<span lang="pt-BR">Estudos Avançados</span>, 38*(112). https://doi.org/10.1590/s0103-4014.202438112.012
+
 - Mello, D. (2023, February 26). <span lang="pt-BR">Número de mortes confirmadas no litoral norte de SP chega a 64</span> [Confirmed deaths on the north coast of São Paulo reach 64]. *Agência Brasil*. https://agenciabrasil.ebc.com.br/geral/noticia/2023-02/numero-de-mortes-confirmadas-no-litoral-norte-de-sp-chega-64
 
 - Milenioscuro. (2015a). *Brazil in 1534* [Map]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Brazil_in_1534.svg
@@ -190,7 +214,15 @@ description: Sources used on this website, in APA style.
 
 - Milenioscuro. (2015g). *Brazil in 1943* [Map]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Brazil_in_1943.svg
 
+- Ministério da Agricultura e Pecuária. (2024, April 9). *<span lang="pt-BR">Portos do arco norte representam 31,6% das exportações de milho e soja, em março</span>* [Arco Norte ports account for 31.6% of corn and soybean exports in March]. Agência Gov. https://agenciagov.ebc.com.br/noticias/202404/portos-do-arco-norte-representam-31-6-das-exportacoes-de-milho-e-soja-em-marco
+
 - Ministério das Comunicações. (2026, July 21). *<span lang="pt-BR">Como receber alertas da Defesa Civil sobre situações de emergência no celular?</span>* [How to receive civil defense emergency alerts on your phone?]. https://www.gov.br/mcom/pt-br/noticias/2026/copy_of_julho/como-receber-alertas-da-defesa-civil-sobre-situacoes-de-emergencia-no-celular
+
+- Ministério de Portos e Aeroportos. (2025, August 13). *<span lang="pt-BR">Portos brasileiros têm o melhor semestre da história</span>* [Brazilian ports have the best half-year in history]. Agência Gov. https://agenciagov.ebc.com.br/noticias/202508/portos-brasileiros-tem-o-melhor-semestre-da-historia
+
+- Ministério de Portos e Aeroportos. (2026, January 16). *<span lang="pt-BR">Porto de Santos movimenta 186,4 milhões de toneladas em 2025 e avança para ampliar sua capacidade</span>* [Port of Santos handles 186.4 million tons in 2025 and moves to expand its capacity]. Agência Gov. https://agenciagov.ebc.com.br/noticias/202601/porto-de-santos-movimenta-186-4-milhoes-de-toneladas-em-2025-e-avanca-para-ampliar-sua-capacidade
+
+- Ministério do Desenvolvimento, Indústria, Comércio e Serviços. (2026, January 6). *<span lang="pt-BR">Exportações brasileiras alcançam US$ 349 bi em 2025 e batem recorde histórico</span>* [Brazilian exports reach US$349 billion in 2025 and set a historic record]. https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/janeiro/exportacoes-brasileiras-alcancam-us-349-bi-em-2025-e-batem-recorde-historico
 
 - Ministério do Meio Ambiente. (2017, November 21). *<span lang="pt-BR">Programa de Revitalização da Bacia Hidrográfica do Rio São Francisco</span>* [São Francisco River Basin Revitalization Program] [Presentation]. <span lang="pt-BR">Câmara dos Deputados</span>. https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-temporarias/externas/55a-legislatura/copy2_of_situacao-hidrica-dos-municipios-de-minas-gerais/documentos/audiencias-publicas/MMA.pdf
 
@@ -198,13 +230,25 @@ description: Sources used on this website, in APA style.
 
 - NASA. (1991). *Amazon river delta* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Amazon-river-delta-NASA.jpg
 
+- NASA. (2004). *Cyclone Catarina from the ISS on March 26, 2004* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Cyclone_Catarina_from_the_ISS_on_March_26_2004.JPG
+
+- NASA Earth Observatory. (2004a, April 5). "Hurricane" Catarina hits Brazil. https://science.nasa.gov/earth/earth-observatory/hurricane-catarina-hits-brazil-4369/
+
+- NASA Earth Observatory. (2004b, March 29). Rare South Atlantic tropical cyclone. https://science.nasa.gov/earth/earth-observatory/rare-south-atlantic-tropical-cyclone-12939/
+
+- NASA Earth Observatory. (2005, May 7). Malvinas Current, South America. https://science.nasa.gov/earth/earth-observatory/malvinas-current-south-america-5479/
+
 - NASA/METI/AIST/Japan Space Systems, & U.S./Japan ASTER Science Team. (2017). *Carajas Mine, Brazil (ASTER)* [Satellite image]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Carajas_Mine,_Brazil_(ASTER).jpg
 
 - Nascimento, L. (2024, July 26). UNESCO declares Lençóis Maranhenses Park a World Heritage Site. *Agência Brasil*. https://agenciabrasil.ebc.com.br/en/geral/noticia/2024-07/unesco-declares-lencois-maranhenses-park-world-heritage-site
 
 - National Geographic Brasil. (2023, September 12). *<span lang="pt-BR">Por que no Brasil não tem grandes terremotos?</span>* [Why doesn't Brazil have big earthquakes?]. https://www.nationalgeographicbrasil.com/meio-ambiente/2023/09/por-que-no-brasil-nao-tem-grandes-terremotos
 
+- National Oceanic and Atmospheric Administration. (2023, September 27). *Tsunami generation: Earthquakes*. JetStream. https://www.noaa.gov/jetstream/tsunamis/tsunami-generation-earthquakes
+
 - NordNordWest. (2009). *Brazil location map* [Map]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Brazil_location_map.svg
+
+- Observatório Nacional de Transporte e Logística. (2025). *<span lang="pt-BR">Infraestrutura de transportes e o impacto em custos logísticos</span>* [Transport infrastructure and its impact on logistics costs]. Infra S.A. https://ontl.infrasa.gov.br/wp-content/uploads/2025/05/Infraestrutura-de-Transportes-e-o-Impacto-em-Custos-Logisticos.pdf
 
 - Observatory of Economic Complexity. (n.d.). *Iron ore in Brazil*. Retrieved November 14, 2026, from https://oec.world/en/profile/bilateral-product/iron-ore/reporter/bra
 
@@ -218,11 +262,15 @@ description: Sources used on this website, in APA style.
 
 - Pereira, T. (2006). *Morro do Pico and Conceição Beach in Fernando de Noronha* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Morro_do_Pico_and_Concei%C3%A7%C3%A3o_Beach_in_Fernando_de_Noronha.jpg
 
+- Pivetta, M. (2013, October). <span lang="pt-BR">A última grande alta do Atlântico</span> [The Atlantic's last great rise]. *<span lang="pt-BR">Revista Pesquisa FAPESP</span>*, (212). https://revistapesquisa.fapesp.br/a-ultima-grande-alta-do-atlantico/
+
 - Pivetta, M., & Fontanetto, R. (2024, April). Global warming leads to emergence of Brazil's first arid zone and expansion of semiarid climate and dry areas. *Pesquisa FAPESP*, (338). https://revistapesquisa.fapesp.br/en/global-warming-leads-to-emergence-of-brazils-first-arid-zone-and-expansion-of-semiarid-climate-and-dry-areas/
 
 - Prefeitura de Cachoeiro de Itapemirim. (2010). *<span lang="pt-BR">Pôr do sol no Rio Itapemirim, Cachoeiro de Itapemirim ES</span>* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:P%C3%B4r_do_sol_no_Rio_Itapemirim,_Cachoeiro_de_Itapemirim_ES.jpg
 
 - Revista Cultivar. (2026, June 23). <span lang="pt-BR">Brasília sedia evento sobre Sistema Plantio Direto em julho</span> [Brasília hosts no-till farming event in July]. https://revistacultivar.com.br/noticias/brasilia-sedia-evento-sobre-sistema-plantio-direto-em-julho
+
+- Ribeiro, V. (2020, February 14). <span lang="pt-BR">Governo conclui obras da BR-163 com inauguração de trecho em Altamira</span> [Government finishes work on the BR-163 with the opening of a stretch in Altamira] [Audio report]. *<span lang="pt-BR">Radioagência Nacional</span>*. https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2020-02/governo-conclui-obras-da-br-163-com-inauguracao-de
 
 - Rocha-Campos, A. C. (2002a). <span lang="pt-BR">Rocha moutonnée de Salto, SP: Típico registro de abrasão glacial do Neopaleozóico</span> [The Salto roche moutonnée, São Paulo: A typical record of Late Paleozoic glacial abrasion]. In C. Schobbenhaus et al. (Eds.), *<span lang="pt-BR">Sítios geológicos e paleontológicos do Brasil</span>* (pp. 155–159). DNPM/CPRM–SIGEP. https://sigep.eco.br/sitio021/sitio021.pdf
 
@@ -230,11 +278,19 @@ description: Sources used on this website, in APA style.
 
 - Rodrigo.Argenton. (2015). *<span lang="pt-BR">Estufa principal do Jardim Botânico de Curitiba</span> 02* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Estufa_principal_do_Jardim_Bot%C3%A2nico_de_Curitiba_02.jpg
 
+- Rodrigues, M. (2024, July). <span lang="pt-BR">Calamidade prevista</span> [A foreseen calamity]. *<span lang="pt-BR">Revista Pesquisa FAPESP</span>*, (341), 46–49. https://revistapesquisa.fapesp.br/wp-content/uploads/2024/07/046-049_contencao-enchentes_341.pdf
+
 - Rosa, E. L. M. da, Vesely, F. F., & França, A. B. (2016). A review on late Paleozoic ice-related erosional landforms in the Paraná Basin: Origin and paleogeographical implications. *Brazilian Journal of Geology, 46*(2), 147–166. https://doi.org/10.1590/2317-4889201620160050
 
 - Rovedder, A. P., Eltz, F. L. F., Girardi-Deiro, A. M., & Deble, L. (2005). <span lang="pt-BR">Análise da composição florística do campo nativo afetado pelo fenômeno da arenização no sudoeste do Rio Grande do Sul</span> [Floristic composition of native grassland affected by sand patches in southwestern Rio Grande do Sul]. *<span lang="pt-BR">Revista Brasileira de Agrociência</span>, 11*(4), 501–503. https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1095149/1/artigo19.pdf
 
+- Secretaria de Comércio Exterior. (2026). *<span lang="pt-BR">Resultados do comércio exterior brasileiro: Dados consolidados</span>* [Results of Brazilian foreign trade: Consolidated data] [Data set]. <span lang="pt-BR">Ministério do Desenvolvimento, Indústria, Comércio e Serviços</span>. Retrieved November 28, 2026, from https://balanca.mdic.gov.br/balanca/publicacoes_dados_consolidados/pg.html
+
+- Secretaria de Comunicação Social. (2024, May 23). *<span lang="pt-BR">Auxílio Reconstrução: Tire todas as dúvidas</span>* [Reconstruction Aid: All your questions answered]. Agência Gov. https://agenciagov.ebc.com.br/noticias/202405/auxilio-reconstrucao-tire-todas-as-suas-duvidas
+
 - <span lang="pt-BR">Serviço Geológico do Brasil</span>. (n.d.). *<span lang="pt-BR">Saiba mais – Cartografia de riscos geológicos</span>* [Learn more: Geological risk mapping]. Retrieved November 21, 2026, from https://www.sgb.gov.br/pt/saiba-mais-cartografia-de-riscos-geologicos
+
+- <span lang="pt-BR">Serviço Geológico do Brasil</span>. (2023, December 4). *<span lang="pt-BR">Em um ano, tecnologia do SGB já beneficiou mais de 9 milhões de pessoas com alertas de inundação</span>* [In one year, SGB technology has benefited more than 9 million people with flood alerts]. Agência Gov. https://agenciagov.ebc.com.br/noticias/202312/tecnologia-que-utiliza-dados-do-servico-geologico-do-brasil-ja-beneficiou-em-um-ano-mais-de-9-milhoes-de-pessoas-com-alertas-de-inundacao
 
 - <span lang="pt-BR">Serviço Geológico do Brasil</span>. (2026, March 2). *<span lang="pt-BR">Serviço Geológico do Brasil identificou mais de 17,7 mil áreas de risco no país</span>* [Geological Survey of Brazil identified more than 17,700 risk areas in the country]. https://www.sgb.gov.br/sala-de-imprensa/-/asset_publisher/ujyx/content/servico-geologico-do-brasil-identificou-mais-de-17-7-mil-areas-de-risco-no-pais-1
 
@@ -242,9 +298,17 @@ description: Sources used on this website, in APA style.
 
 - Silveira, C. S., Rodrigues, J. G., Araripe, D. R., Bernedo, A. V. B., & Mantovano, J. L. (2022). Geochemistry of a spheroidal weathering profile in a tropical mountainous landscape, Rio de Janeiro, Brazil. *Anais da Academia Brasileira de Ciências, 94*(suppl. 3). https://doi.org/10.1590/0001-3765202220210544
 
+- Sinimbú, F. (2024, September 11). Madeira River falls to 71 cm, below minimum level of 2023. *Agência Brasil*. https://agenciabrasil.ebc.com.br/en/geral/noticia/2024-09/madeira-river-falls-71-centimeters-below-minimum-level-2023
+
+- Sousa, J. G. de. (2023). *<span lang="pt-BR">Seca na Amazônia em Outubro de 2023</span>* [Photograph]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Seca_na_Amaz%C3%B4nia_em_Outubro_de_2023.jpg
+
+- Souza, A. G. H., & Marmos, J. L. (2021). *<span lang="pt-BR">Nota explicativa da delimitação da mancha de inundação do rio Negro na zona urbana de Manaus (AM)</span>* [Explanatory note on the mapping of the Rio Negro flood area in urban Manaus, Amazonas]. <span lang="pt-BR">Serviço Geológico do Brasil</span>. https://rigeo.sgb.gov.br/bitstream/doc/23747/1/nota-explicativa_manchainundacao.pdf
+
 - Souza, O. A. P. de, Rachinhas, B. C., & Rodrigues, J. (2017). *<span lang="pt-BR">Análise sísmica de estruturas de edifícios de acordo com a NBR 15421</span>* [Seismic analysis of building structures according to NBR 15421] [Conference paper]. <span lang="pt-BR">Universidade Federal de Pelotas</span>. https://anais-siiepe.ufpel.edu.br/2017/EN_02105.pdf
 
 - Ssolbergj. (2008). *Brazil (orthographic projection)* [Map]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Brazil_(orthographic_projection).svg
+
+- Stuckert, R. (2024). *<span lang="pt-BR">05.05.2024 - Sobrevoo das áreas afetadas pelas chuvas em Canoas</span>* [Photograph]. <span lang="pt-BR">Presidência da República</span>; Wikimedia Commons. https://commons.wikimedia.org/wiki/File:05.05.2024_-_Sobrevoo_das_%C3%A1reas_afetadas_pelas_chuvas_em_Canoas_-_53700500641.jpg
 
 - Tribuna do Paraná. (2006, July 4). <span lang="pt-BR">MMA firma acordo de cooperação técnica para implementar o PAN-Brasil</span> [Environment ministry signs technical cooperation agreement to implement PAN-Brasil]. https://www.tribunapr.com.br/noticias/mma-firma-acordo-de-cooperacao-tecnica-para-implementar-o-pan-brasil/amp/
 
@@ -286,4 +350,4 @@ description: Sources used on this website, in APA style.
 
 - Wilson, I. R., Santos, H. S., & Santos, P. S. (1998). <span lang="pt-BR">Caulins brasileiros: Alguns aspectos da geologia e da mineralogia</span> [Brazilian kaolins: Some aspects of geology and mineralogy]. *<span lang="pt-BR">Cerâmica</span>, 44*(287–288). https://doi.org/10.1590/S0366-69131998000400003
 
-**Note on AI use:** AI (Claude, by Anthropic) was used to review the English, to help write the site's code, and, on the Week 3 and Week 4 pages, to help find sources and draft the text. Every source listed here was opened and checked against the facts it supports.
+**Note on AI use:** AI (Claude, by Anthropic) was used to review the English, to help write the site's code, and, on the Week 3, Week 4, and Week 5 pages, to help find sources and draft the text. Every source listed here was opened and checked against the facts it supports.
