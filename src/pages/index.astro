@@ -41,6 +41,7 @@ const placeIndex = (place?: { lat: number; lon: number }) => {
   return i < 0 ? undefined : String(i);
 };
 const anyPublished = processes.some((p) => !p.data.draft);
+const anyDraft = processes.some((p) => p.data.draft);
 const photoSizes = await Promise.all(photos.map((p) => imageMetadata(readFileSync(`public/${p.src}`))));
 const webp = (src: string) => src.replace(/\.jpe?g$/, '.webp');
 ---
@@ -151,7 +152,7 @@ const webp = (src: string) => src.replace(/\.jpe?g$/, '.webp');
         <figcaption>
           <span class="atlas-caption-lead">Where each weekly page looks at Brazil: one Earth Processes page each week, from Week 2 to Week 6.</span>
           <span class="atlas-key">
-            <span class="atlas-key-item"><span class="atlas-key-mark is-draft" aria-hidden="true"></span>Coming soon</span>
+            {anyDraft && <span class="atlas-key-item"><span class="atlas-key-mark is-draft" aria-hidden="true"></span>Coming soon</span>}
             {anyPublished && <span class="atlas-key-item"><span class="atlas-key-mark" aria-hidden="true"></span>Published</span>}
             {authorPlaces.length > 0 && (
               <span class="atlas-key-item"><span class="atlas-key-mark is-home" aria-hidden="true"></span>My places</span>

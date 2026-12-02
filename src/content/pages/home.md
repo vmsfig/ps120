@@ -52,7 +52,7 @@ Portugal claimed the land in 1500, and for more than three centuries Brazil was 
 
 ## Culture and Society
 
-Brazilians speak Portuguese, which sets the country apart from its Spanish-speaking neighbors. The 2022 census counted about 203 million people ([Instituto Brasileiro de Geografia e Estatística [IBGE], 2023](/ps120/references/#ref-instituto-4)), most of them living in cities near the coast. Brazilian culture blends Indigenous, African, and European roots, which can be seen in its food, its music such as samba and bossa nova, its religious life, and celebrations like Carnival.
+Brazilians speak Portuguese, which sets the country apart from its Spanish-speaking neighbors. The 2022 census counted about 203 million people ([Instituto Brasileiro de Geografia e Estatística [IBGE], 2023](/ps120/references/#ref-instituto-5)), most of them living in cities near the coast. Brazilian culture blends Indigenous, African, and European roots, which can be seen in its food, its music such as samba and bossa nova, its religious life, and celebrations like Carnival.
 
 ## Economy
 
