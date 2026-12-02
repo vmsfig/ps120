@@ -409,3 +409,5 @@ description: Sources used on this website, in APA style.
 - Zifan, A. (2016). *Brazil map of Köppen climate classification* [Map]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Brazil_map_of_K%C3%B6ppen_climate_classification.svg
 
 - Zorzetto, R. (2009, April). <span lang="pt-BR">Um rio que flui pelo ar</span> [A river that flows through the air]. *<span lang="pt-BR">Revista Pesquisa FAPESP</span>*, (158). https://revistapesquisa.fapesp.br/um-rio-que-flui-pelo-ar/
+
+**Note on AI use:** AI (Claude, by Anthropic) was used to review the English, to help write the site's code, and, on the Week 3, Week 4, Week 5, and Week 6 pages, to help find sources and draft the text. Every source listed here was opened and checked against the facts it supports.
